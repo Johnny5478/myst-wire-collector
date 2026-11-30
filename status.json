@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-11-30T03:34:54Z",
+  "ranAt": "2026-11-30T05:07:39Z",
   "feeds": [
     {
       "name": "PR Newswire",
       "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 15,
+      "new": 5,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://www.prnewswire.com/rss/energy-latest-news/energy-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 9,
+      "new": 8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "url": "https://www.prnewswire.com/rss/entertainment-media-latest-news/entertainment-media-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 6,
+      "new": 5,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "url": "https://www.prnewswire.com/rss/environment-latest-news/environment-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 16,
+      "new": 15,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "url": "https://www.prnewswire.com/rss/health-latest-news/health-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 7,
+      "new": 5,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.prnewswire.com/rss/multicultural-latest-news/multicultural-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 13,
+      "new": 14,
       "error": null
     },
     {
@@ -157,7 +157,7 @@
       "name": "Business Wire",
       "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
       "status": "ok",
-      "items": 14,
+      "items": 15,
       "new": 2,
       "error": null
     },
@@ -177,7 +177,7 @@
       "feeds": 17,
       "ok": 17,
       "items": 340,
-      "new": 136,
+      "new": 122,
       "lastError": null
     },
     {
@@ -192,7 +192,7 @@
       "name": "Business Wire",
       "feeds": 1,
       "ok": 1,
-      "items": 14,
+      "items": 15,
       "new": 2,
       "lastError": null
     },
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 174,
-  "newThisRun": 148,
-  "newest": "2026-11-30T03:26:00Z",
-  "oldest": "2026-11-28T15:37:00Z"
+  "itemsStored": 180,
+  "newThisRun": 134,
+  "newest": "2026-11-30T05:00:00Z",
+  "oldest": "2026-11-28T17:17:00Z"
 }
