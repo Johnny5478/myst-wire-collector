@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-04T22:38:13Z",
+  "ranAt": "2026-12-04T23:23:39Z",
   "feeds": [
     {
       "name": "PR Newswire",
       "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 2,
+      "new": 8,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
       "status": "ok",
       "items": 20,
-      "new": 1,
+      "new": 3,
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "name": "Business Wire",
       "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
       "status": "ok",
-      "items": 451,
-      "new": 1,
+      "items": 459,
+      "new": 18,
       "error": null
     },
     {
@@ -177,7 +177,7 @@
       "feeds": 17,
       "ok": 17,
       "items": 340,
-      "new": 2,
+      "new": 8,
       "lastError": null
     },
     {
@@ -185,15 +185,15 @@
       "feeds": 2,
       "ok": 2,
       "items": 40,
-      "new": 3,
+      "new": 5,
       "lastError": null
     },
     {
       "name": "Business Wire",
       "feeds": 1,
       "ok": 1,
-      "items": 451,
-      "new": 1,
+      "items": 459,
+      "new": 18,
       "lastError": null
     },
     {
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 2713,
-  "newThisRun": 6,
-  "newest": "2026-12-04T22:30:00Z",
-  "oldest": "2026-12-03T10:41:00Z"
+  "itemsStored": 2688,
+  "newThisRun": 31,
+  "newest": "2026-12-04T23:20:00Z",
+  "oldest": "2026-12-03T11:25:00Z"
 }
