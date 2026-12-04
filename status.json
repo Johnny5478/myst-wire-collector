@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T21:37:34Z",
+  "ranAt": "2026-12-04T22:20:51Z",
   "feeds": [
     {
       "name": "PR Newswire",
@@ -142,7 +142,7 @@
       "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
       "status": "ok",
       "items": 20,
-      "new": 9,
+      "new": 7,
       "error": null
     },
     {
@@ -150,15 +150,15 @@
       "url": "https://www.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States",
       "status": "ok",
       "items": 20,
-      "new": 1,
+      "new": 3,
       "error": null
     },
     {
       "name": "Business Wire",
       "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
       "status": "ok",
-      "items": 467,
-      "new": 11,
+      "items": 451,
+      "new": 14,
       "error": null
     },
     {
@@ -192,8 +192,8 @@
       "name": "Business Wire",
       "feeds": 1,
       "ok": 1,
-      "items": 467,
-      "new": 11,
+      "items": 451,
+      "new": 14,
       "lastError": null
     },
     {
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 2706,
-  "newThisRun": 26,
-  "newest": "2026-12-04T21:33:00Z",
-  "oldest": "2026-12-03T09:45:00Z"
+  "itemsStored": 2718,
+  "newThisRun": 29,
+  "newest": "2026-12-04T22:19:00Z",
+  "oldest": "2026-12-03T10:21:00Z"
 }
