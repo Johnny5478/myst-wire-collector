@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-04T11:56:10Z",
+  "ranAt": "2026-12-04T12:01:47Z",
   "feeds": [
     {
       "name": "PR Newswire",
       "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 20,
+      "new": 10,
       "error": null
     },
     {
@@ -142,23 +142,23 @@
       "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
       "status": "ok",
       "items": 20,
-      "new": 14,
+      "new": 7,
       "error": null
     },
     {
       "name": "GlobeNewswire",
       "url": "https://www.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States",
-      "status": "error",
-      "items": 0,
-      "new": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "items": 20,
+      "new": 11,
+      "error": null
     },
     {
       "name": "Business Wire",
       "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
       "status": "ok",
       "items": 779,
-      "new": 37,
+      "new": 0,
       "error": null
     },
     {
@@ -177,23 +177,23 @@
       "feeds": 17,
       "ok": 17,
       "items": 340,
-      "new": 20,
+      "new": 10,
       "lastError": null
     },
     {
       "name": "GlobeNewswire",
       "feeds": 2,
-      "ok": 1,
-      "items": 20,
-      "new": 14,
-      "lastError": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": 2,
+      "items": 40,
+      "new": 18,
+      "lastError": null
     },
     {
       "name": "Business Wire",
       "feeds": 1,
       "ok": 1,
       "items": 779,
-      "new": 37,
+      "new": 0,
       "lastError": null
     },
     {
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 2156,
-  "newThisRun": 71,
-  "newest": "2026-12-04T11:51:00Z",
-  "oldest": "2026-12-02T23:57:00Z"
+  "itemsStored": 2179,
+  "newThisRun": 28,
+  "newest": "2026-12-04T12:00:00Z",
+  "oldest": "2026-12-03T00:06:00Z"
 }
