@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-05T21:39:59Z",
+  "ranAt": "2026-12-05T22:39:23Z",
   "feeds": [
     {
       "name": "PR Newswire",
       "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 3,
+      "new": 2,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "url": "https://www.prnewswire.com/rss/telecommunications-latest-news/telecommunications-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 11,
+      "new": 12,
       "error": null
     },
     {
@@ -150,15 +150,15 @@
       "url": "https://www.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States",
       "status": "ok",
       "items": 20,
-      "new": 2,
+      "new": 4,
       "error": null
     },
     {
       "name": "Business Wire",
       "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
       "status": "ok",
-      "items": 50,
-      "new": 2,
+      "items": 48,
+      "new": 1,
       "error": null
     },
     {
@@ -185,15 +185,15 @@
       "feeds": 2,
       "ok": 2,
       "items": 40,
-      "new": 2,
+      "new": 4,
       "lastError": null
     },
     {
       "name": "Business Wire",
       "feeds": 1,
       "ok": 1,
-      "items": 50,
-      "new": 2,
+      "items": 48,
+      "new": 1,
       "lastError": null
     },
     {
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 1150,
-  "newThisRun": 20,
-  "newest": "2026-12-05T21:33:00Z",
-  "oldest": "2026-12-04T09:44:00Z"
+  "itemsStored": 1129,
+  "newThisRun": 21,
+  "newest": "2026-12-05T22:36:00Z",
+  "oldest": "2026-12-04T10:40:00Z"
 }
