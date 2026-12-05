@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-05T11:24:00Z",
+  "ranAt": "2026-12-05T12:22:32Z",
   "feeds": [
     {
       "name": "PR Newswire",
       "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 1,
+      "new": 2,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://www.prnewswire.com/rss/sports-latest-news/sports-latest-news-list.rss",
       "status": "ok",
       "items": 20,
-      "new": 3,
+      "new": 2,
       "error": null
     },
     {
@@ -205,8 +205,8 @@
       "lastError": "HTTPError: HTTP Error 404: Not Found"
     }
   ],
-  "itemsStored": 1294,
+  "itemsStored": 1266,
   "newThisRun": 12,
-  "newest": "2026-12-05T11:00:00Z",
-  "oldest": "2026-12-03T23:24:00Z"
+  "newest": "2026-12-05T11:45:00Z",
+  "oldest": "2026-12-04T00:23:00Z"
 }
